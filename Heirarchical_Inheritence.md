@@ -76,5 +76,6 @@ p.getPatientDetails()
 ~~~
 ## Sample Output
 <img width="262" height="220" alt="image" src="https://github.com/user-attachments/assets/bd1e8e19-db0f-48fd-abda-0fab9672f278" />
+
 ## Result
 Thus,To write a Python program that uses **Hierarchical Inheritance** to input and display **Employee** and **Patient** details.
